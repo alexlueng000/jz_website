@@ -1161,15 +1161,15 @@ a.download-link span i{
 }
 
 .img-bkg01{
-    background-image: url('../img/pics/img-bkg01.jpg');
+    background-image: url('../img/solutions/solution1.png');
 }
 
 .img-bkg02{
-    background-image: url('../img/pics/img-bkg02.jpg');
+    background-image: url('../img/solutions/solution2.jpg');
 }
 
 .img-bkg03{
-    background-image: url('../img/pics/img-bkg03.jpg');
+    background-image: url('../img/solutions/solution3.png');
 }
 
 *[class*="img-bkg"]{
