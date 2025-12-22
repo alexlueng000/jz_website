@@ -1153,7 +1153,7 @@ a.download-link span i{
 }
 
 .custom-col-padding-both{
-    padding: 120px 70px;
+    padding: 80px 70px;
 }
 
 .custom-col-padding-bottom{
@@ -1161,7 +1161,7 @@ a.download-link span i{
 }
 
 .img-bkg01{
-    background-image: url('../img/solutions/solution1.png');
+    background-image: url('../img/solutions/solution3.png');
 }
 
 .img-bkg02{
@@ -1169,7 +1169,7 @@ a.download-link span i{
 }
 
 .img-bkg03{
-    background-image: url('../img/solutions/solution3.png');
+    background-image: url('../img/solutions/solution1.png');
 }
 
 *[class*="img-bkg"]{

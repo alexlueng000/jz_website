@@ -141,13 +141,13 @@
 }
 
 .stat-number {
-  font-size: 36px;
+  font-size: 64px;
   font-weight: 700;
-  color: #1f4fd8; /* Logo 主蓝 */
+  color: #182ca7; /* Logo 主蓝 */
 }
 
 .stat-label {
-  margin-top: 20px;
+  margin-top: 30px;
   font-size: 18px;
   color: #555;
   font-weight: bold;
@@ -336,4 +336,14 @@ ul.home-clients-li.clearfix::after{
 @media (max-width: 575.98px){
   .strength-grid{ grid-template-columns: 1fr; }
   .strength-num{ font-size: 32px; }
+}
+
+
+.company-float-img{
+  float: right;
+  width: 560px;          /* 放大：你可以改成 480/520/560 */
+  max-width: 45%;        /* 避免挤爆文字区 */
+  height: auto;
+  margin: 8px 0 18px 24px;  /* 关键：和文字拉开距离 */
+  border-radius: 6px;    /* 可选：更精致 */
 }
